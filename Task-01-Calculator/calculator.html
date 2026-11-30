@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CalcPro — Internship Task</title>
+  <link rel="stylesheet" href="calculator.css" />
+</head>
+<body>
+
+  <!-- ── Dark / Light Mode Toggle ── -->
+  <div class="theme-toggle-wrap">
+    <span class="theme-label" id="themeLabel">🌙 Dark</span>
+    <div class="toggle-track" id="themeToggle" title="Toggle theme (press T)">
+      <div class="toggle-knob" id="toggleKnob"></div>
+    </div>
+  </div>
+
+  <!-- ── Calculator ── -->
+  <div class="calc-wrap">
+    <div class="calculator" id="calculator">
+
+      <!-- Header -->
+      <div class="calc-header">
+        <h1>Calc<span>Pro</span> &mdash; Internship Task</h1>
+      </div>
+
+      <!-- Display Screen -->
+      <div class="display" id="display">
+        <div class="expression" id="expression">&nbsp;</div>
+        <div class="current"   id="current">0</div>
+      </div>
+
+      <!-- Keyboard Shortcut Chips -->
+      <div class="key-hint">
+        <span data-key="0–9">0–9</span>
+        <span data-key="+ – * /">+ – * /</span>
+        <span data-key="Enter">Enter =</span>
+        <span data-key="Backspace">⌫ Backspace</span>
+        <span data-key="Esc">Esc / C</span>
+        <span data-key=".">. decimal</span>
+        <span data-key="%">% percent</span>
+        <span data-key="T">T theme</span>
+      </div>
+
+      <!-- Button Grid -->
+      <div class="buttons">
+
+        <!-- Row 1: Utility -->
+        <button class="btn-clear" data-action="clear"   title="Clear All (Esc or C or Del)">AC</button>
+        <button class="btn-clear" data-action="sign"    title="Toggle +/− (N key)">+/−</button>
+        <button class="btn-clear" data-action="percent" title="Percent (% or P key)">%</button>
+        <button class="btn-op"    data-action="operator" data-op="/" title="Divide (/ key)">÷</button>
+
+        <!-- Row 2 -->
+        <button class="btn-num" data-action="digit" data-digit="7">7</button>
+        <button class="btn-num" data-action="digit" data-digit="8">8</button>
+        <button class="btn-num" data-action="digit" data-digit="9">9</button>
+        <button class="btn-op"  data-action="operator" data-op="*" title="Multiply (* or X key)">×</button>
+
+        <!-- Row 3 -->
+        <button class="btn-num" data-action="digit" data-digit="4">4</button>
+        <button class="btn-num" data-action="digit" data-digit="5">5</button>
+        <button class="btn-num" data-action="digit" data-digit="6">6</button>
+        <button class="btn-op"  data-action="operator" data-op="-" title="Subtract (- key)">−</button>
+
+        <!-- Row 4 -->
+        <button class="btn-num" data-action="digit" data-digit="1">1</button>
+        <button class="btn-num" data-action="digit" data-digit="2">2</button>
+        <button class="btn-num" data-action="digit" data-digit="3">3</button>
+        <button class="btn-op"  data-action="operator" data-op="+" title="Add (+ key)">+</button>
+
+        <!-- Row 5 -->
+        <button class="btn-num span-2" data-action="digit" data-digit="0" title="Zero">0</button>
+        <button class="btn-num"        data-action="decimal" title="Decimal (. key)">·</button>
+        <button class="btn-eq"         data-action="equals"  title="Equals (Enter key)">=</button>
+
+      </div>
+
+      <div class="calc-footer">⌨ full keyboard support &bull; press <strong>T</strong> to toggle theme &bull; built with ♥</div>
+    </div>
+  </div>
+
+  <script src="calculator.js"></script>
+</body>
+</html>
