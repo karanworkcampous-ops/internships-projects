@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Interactive Image Gallery — Internship Task</title>
+  <link rel="stylesheet" href="gallery.css" />
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Ambient background glow elements -->
+  <div class="ambient-glow glow-1"></div>
+  <div class="ambient-glow glow-2"></div>
+
+  <div class="gallery-container">
+    <!-- Header -->
+    <header class="gallery-header">
+      <span class="badge">Portfolio &bull; Internship Task</span>
+      <h1>Visual <span>Gallery</span></h1>
+      <p>Explore stunning photography curated across diverse categories with smooth interactive lightbox view.</p>
+    </header>
+
+    <!-- Category Filters -->
+    <nav class="filter-wrapper" aria-label="Category Filters">
+      <button class="filter-btn active" data-filter="all">All Photos</button>
+      <button class="filter-btn" data-filter="nature">Nature</button>
+      <button class="filter-btn" data-filter="architecture">Architecture</button>
+      <button class="filter-btn" data-filter="travel">Travel</button>
+      <button class="filter-btn" data-filter="animals">Wildlife</button>
+    </nav>
+
+    <!-- Gallery Grid -->
+    <main class="gallery-grid" id="galleryGrid">
+
+      <!-- Item 1: Nature -->
+      <article class="gallery-card" data-category="nature" data-index="0">
+        <div class="card-inner">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80" alt="Majestic alpine lake surrounded by pine mountains" loading="lazy" />
+          <div class="card-overlay">
+            <span class="card-tag">Nature</span>
+            <h3 class="card-title">Alpine Mountain Lake</h3>
+            <p class="card-desc">Breathtaking serene mountain reflection during dawn</p>
+            <span class="view-btn">View Full &rarr;</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 2: Architecture -->
+      <article class="gallery-card" data-category="architecture" data-index="1">
+        <div class="card-inner">
+          <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80" alt="Futuristic modern architectural building curves" loading="lazy" />
+          <div class="card-overlay">
+            <span class="card-tag">Architecture</span>
+            <h3 class="card-title">Curved Geometry</h3>
+            <p class="card-desc">Sleek contemporary architectural structure with rhythmic curves</p>
+            <span class="view-btn">View Full &rarr;</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 3: Travel -->
+      <article class="gallery-card" data-category="travel" data-index="2">
+        <div class="card-inner">
+          <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=1200&q=80" alt="Famous streets of Paris near Notre-Dame" loading="lazy" />
+          <div class="card-overlay">
+            <span class="card-tag">Travel</span>
+            <h3 class="card-title">Romantic Parisian Streets</h3>
+            <p class="card-desc">Golden hour stroll across the historic walkways of Paris</p>
+            <span class="view-btn">View Full &rarr;</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 4: Animals -->
+      <article class="gallery-card" data-category="animals" data-index="3">
+        <div class="card-inner">
+          <img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=1200&q=80" alt="Giant panda resting on tree branch" loading="lazy" />
+          <div class="card-overlay">
+            <span class="card-tag">Wildlife</span>
+            <h3 class="card-title">Giant Panda in Forest</h3>
+            <p class="card-desc">Gentle giant enjoying a peaceful afternoon in bamboo forest</p>
+            <span class="view-btn">View Full &rarr;</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 5: Nature -->
+      <article class="gallery-card" data-category="nature" data-index="4">
+        <div class="card-inner">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80" alt="Misty forest trees shrouded in morning fog" loading="lazy" />
+          <div class="card-overlay">
+            <span class="card-tag">Nature</span>
+            <h3 class="card-title">Morning Fog & Forests</h3>
+            <p class="card-desc">Atmospheric morning fog drifting through ancient pine trees</p>
+            <span class="view-btn">View Full &rarr;</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 6: Architecture -->
+      <article class="gallery-card" data-category="architecture" data-index="5">
+        <div class="card-inner">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80" alt="Glass facade skyscraper reaching into clear blue sky" loading="lazy" />
+          <div class="card-overlay">
+            <span class="card-tag">Architecture</span>
+            <h3 class="card-title">Skyscraper Reflections</h3>
+            <p class="card-desc">Minimalist glass facade rising high into the metropolitan sky</p>
+            <span class="view-btn">View Full &rarr;</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 7: Travel -->
+      <article class="gallery-card" data-category="travel" data-index="6">
+        <div class="card-inner">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80" alt="Tropical white sand beach with turquoise ocean waters" loading="lazy" />
+          <div class="card-overlay">
+            <span class="card-tag">Travel</span>
+            <h3 class="card-title">Turquoise Coastline</h3>
+            <p class="card-desc">Untouched tropical paradise with crystal clear blue water</p>
+            <span class="view-btn">View Full &rarr;</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 8: Animals -->
+      <article class="gallery-card" data-category="animals" data-index="7">
+        <div class="card-inner">
+          <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=1200&q=80" alt="Wild red fox staring attentively in natural habitat" loading="lazy" />
+          <div class="card-overlay">
+            <span class="card-tag">Wildlife</span>
+            <h3 class="card-title">Curious Red Fox</h3>
+            <p class="card-desc">Vibrant red fox in a quiet woodland glade</p>
+            <span class="view-btn">View Full &rarr;</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Item 9: Nature -->
+      <article class="gallery-card" data-category="nature" data-index="8">
+        <div class="card-inner">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&q=80" alt="Hiker overlooking scenic sunset valley landscape" loading="lazy" />
+          <div class="card-overlay">
+            <span class="card-tag">Nature</span>
+            <h3 class="card-title">Golden Sunset Valley</h3>
+            <p class="card-desc">Warm sunlight illuminating rolling mountain ranges</p>
+            <span class="view-btn">View Full &rarr;</span>
+          </div>
+        </div>
+      </article>
+
+    </main>
+
+    <!-- Empty State -->
+    <div class="empty-state" id="emptyState" style="display: none;">
+      <p>No photos found in this category.</p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="gallery-footer">
+      <p>Interactive Image Gallery &bull; Responsive Design &bull; Full Keyboard Support</p>
+    </footer>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+
+    <div class="lightbox-content">
+      <!-- Close Button -->
+      <button class="lightbox-btn btn-close" id="btnClose" title="Close (Esc)" aria-label="Close Lightbox">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <!-- Prev Button -->
+      <button class="lightbox-btn btn-prev" id="btnPrev" title="Previous Image (Left Arrow)" aria-label="Previous Image">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="15 18 9 12 15 6"></polyline>
+        </svg>
+      </button>
+
+      <!-- Image & Info Container -->
+      <div class="lightbox-media-wrap">
+        <div class="lightbox-img-loader" id="lightboxLoader"></div>
+        <img class="lightbox-img" id="lightboxImg" src="" alt="Enlarged gallery view" />
+        
+        <div class="lightbox-caption-bar">
+          <div class="caption-text">
+            <span class="caption-tag" id="lightboxTag">Category</span>
+            <h4 class="caption-title" id="lightboxTitle">Image Title</h4>
+            <p class="caption-desc" id="lightboxDesc">Detailed photo description</p>
+          </div>
+          <div class="caption-counter" id="lightboxCounter">1 / 9</div>
+        </div>
+      </div>
+
+      <!-- Next Button -->
+      <button class="lightbox-btn btn-next" id="btnNext" title="Next Image (Right Arrow)" aria-label="Next Image">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="9 18 15 12 9 6"></polyline>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="gallery.js"></script>
+</body>
+</html>
